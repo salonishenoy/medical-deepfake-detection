@@ -65,6 +65,7 @@ frozen-baseline audit; 57 tests pass across CT/MRI. Review and merge remain pend
 - [x] **Team B:** Write the training loop in `src/train.py`.
 - [x] **Team B:** Train the baseline binary classifier (Authentic vs. Manipulated) using the CTGAN training split.
 - [x] **Team B:** Record initial Accuracy, Precision, Recall, and F1-Score (focus heavily on tracking False Negatives).
+- [x] **Team B / Aarti:** Complete eight matched ResNet-18 CT runs, export per-run and seed summaries at three validation/reference operating points, and document the checkpoint handoff. See [matched protocol](docs/RESNET_MATCHED_PROTOCOL.md) and [results](results/resnet18_metrics.csv).
 - [ ] **Team C:** Outline and draft the Midterm Report, incorporating the literature review and baseline metrics.
 - [ ] **All:** Review and submit Midterm Report.
 

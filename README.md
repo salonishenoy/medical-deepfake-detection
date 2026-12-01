@@ -2,6 +2,22 @@
 
 A collaborative research project for developing a 2D deep-learning pipeline that distinguishes authentic CT/MRI scans from synthetically manipulated scans.
 
+## ResNet-18 matched experiments
+
+Aarti's eight matched CT runs use the shared training pipeline: CTGAN injection
+and removal with training seeds 0, 1, and 2; Stable Diffusion injection and removal
+with seed 0. The source-split seed is 42.
+
+```bash
+python scripts/run_matched_resnet.py --root /path/to/archive
+```
+
+See the [matched protocol](docs/RESNET_MATCHED_PROTOCOL.md),
+[per-run metrics](results/resnet18_metrics.csv),
+[seed summaries](results/resnet18_seed_summary.csv), and
+[Team C checkpoint handoff](docs/RESNET_TEAM_C_HANDOFF.md).
+Checkpoints are shared separately and are not committed.
+
 ## Project status
 
 The data loaders, ResNet/EfficientNet classifiers, evaluation pipeline, and Team C
